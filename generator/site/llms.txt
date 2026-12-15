@@ -1,0 +1,22 @@
+# Dock On! Piling Wraps & Repair
+> Dock On! Piling Wraps & Repair is a veteran-owned dock piling protection and restoration business in Northeast Florida, installing UV-resistant HDPE piling wraps and concrete SnapJackets.
+
+- Phone: (904) 826-9179
+- Email: dockonjax@gmail.com
+- Address: 450 State Rd 13 N, St Johns, FL 32259
+- Mailing address: PO Box 600967, Jacksonville, FL 32260
+- Hours: Open 24 hours
+- Google rating: 5.0 from 9 reviews
+- Service area: Northeast Florida
+
+## Services
+- [Piling Wraps](https://rgwebd.github.io/dockonpilingwraps-demo/services/piling-wraps/): UV-resistant HDPE piling wraps that shield dock pilings from marine boring organisms.
+- [Concrete SnapJackets](https://rgwebd.github.io/dockonpilingwraps-demo/services/concrete-snapjackets/): Snap-on PVC jackets filled with concrete that repair and protect damaged dock pilings.
+
+## Pages
+- [Services](https://rgwebd.github.io/dockonpilingwraps-demo/services/)
+- [About](https://rgwebd.github.io/dockonpilingwraps-demo/about/)
+- [Our work](https://rgwebd.github.io/dockonpilingwraps-demo/gallery/)
+- [Reviews](https://rgwebd.github.io/dockonpilingwraps-demo/reviews/)
+- [FAQ](https://rgwebd.github.io/dockonpilingwraps-demo/faq/)
+- [Contact and quotes](https://rgwebd.github.io/dockonpilingwraps-demo/contact/)
